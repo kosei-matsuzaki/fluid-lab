@@ -1,51 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 538" width="360" height="538" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 622" width="360" height="622" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
 <title>Fluid Lab のアプリケーション構成</title>
-<defs><marker id="fluid-lab-arch-app-ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="d-head" d="M0,0.5 L7.5,4 L0,7.5 z" fill="#9aa2b0"/></marker></defs>
-<rect class="d-bg" width="360" height="538" fill="#0f1116"/>
-<rect class="d-frame" x="8" y="10" width="344" height="512" fill="#0a0b0e" stroke="#232733"/>
-<text class="d-frame-label" x="342" y="25" text-anchor="end" font-size="12" fill="#6b7382">ブラウザの中</text>
-<text class="d-tier" x="20" y="44" font-size="12" fill="#6b7382">操作</text>
-<rect class="d-box" x="20.0" y="52" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
-<text class="d-name" x="31.0" y="71" font-size="13" fill="#e9ecf1">サイドバー</text>
-<text class="d-sub" x="31.0" y="88" font-size="12" fill="#9aa2b0">モード切替・スライダー</text>
-<rect class="d-box" x="184.0" y="52" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
-<text class="d-name" x="195.0" y="71" font-size="13" fill="#e9ecf1">キー・ポインタ</text>
-<text class="d-sub" x="195.0" y="88" font-size="12" fill="#9aa2b0">1〜4・Space・ドラッグ</text>
-<line class="d-line" x1="60" y1="103" x2="60" y2="129" stroke="#9aa2b0" stroke-width="1.25" marker-end="url(#fluid-lab-arch-app-ah)"/>
-<text class="d-flow" x="72" y="120.0" font-size="12" fill="#9aa2b0">操作・毎フレーム</text>
-<text class="d-tier" x="20" y="146" font-size="12" fill="#6b7382">ソルバ（4 モード）</text>
-<rect class="d-box" x="20.0" y="154" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
-<text class="d-name" x="31.0" y="173" font-size="13" fill="#e9ecf1">Stable Fluids</text>
-<text class="d-sub" x="31.0" y="190" font-size="12" fill="#9aa2b0">インク 2D・GPU で解く</text>
-<rect class="d-box" x="184.0" y="154" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
-<text class="d-name" x="195.0" y="173" font-size="13" fill="#e9ecf1">FLIP/PIC 2D</text>
-<text class="d-sub" x="195.0" y="190" font-size="12" fill="#9aa2b0">水 2D・JS で解く</text>
-<rect class="d-box" x="20.0" y="208" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
-<text class="d-name" x="31.0" y="227" font-size="13" fill="#e9ecf1">FLIP/PIC 3D</text>
-<text class="d-sub" x="31.0" y="244" font-size="12" fill="#9aa2b0">水 3D・JS で解く</text>
-<rect class="d-box" x="184.0" y="208" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
-<rect class="d-key" x="184.0" y="208" width="3" height="46" fill="#50c7d8"/>
-<text class="d-name" x="195.0" y="227" font-size="13" fill="#e9ecf1">球面浅水方程式</text>
-<text class="d-sub" x="195.0" y="244" font-size="12" fill="#9aa2b0">地球・GPU で解く</text>
-<line class="d-line" x1="60" y1="259" x2="60" y2="285" stroke="#9aa2b0" stroke-width="1.25" marker-end="url(#fluid-lab-arch-app-ah)"/>
-<text class="d-flow" x="72" y="276.0" font-size="12" fill="#9aa2b0">粒子・格子</text>
-<text class="d-tier" x="20" y="302" font-size="12" fill="#6b7382">描画パス</text>
-<rect class="d-box" x="20.0" y="310" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
-<text class="d-name" x="31.0" y="329" font-size="13" fill="#e9ecf1">メタボール</text>
-<text class="d-sub" x="31.0" y="346" font-size="12" fill="#9aa2b0">水 2D の水面</text>
-<rect class="d-box" x="184.0" y="310" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
-<text class="d-name" x="195.0" y="329" font-size="13" fill="#e9ecf1">SSFR</text>
-<text class="d-sub" x="195.0" y="346" font-size="12" fill="#9aa2b0">深度・ぼかし・厚み</text>
-<rect class="d-box" x="20.0" y="364" width="320" height="46" fill="#151820" stroke="#363c4b"/>
-<text class="d-name" x="31.0" y="383" font-size="13" fill="#e9ecf1">レイマーチ</text>
-<text class="d-sub" x="31.0" y="400" font-size="12" fill="#9aa2b0">地形と海面を球で描く</text>
-<line class="d-line" x1="60" y1="415" x2="60" y2="441" stroke="#9aa2b0" stroke-width="1.25" marker-end="url(#fluid-lab-arch-app-ah)"/>
-<text class="d-flow" x="72" y="432.0" font-size="12" fill="#9aa2b0">GLSL（文字列）</text>
-<text class="d-tier" x="20" y="458" font-size="12" fill="#6b7382">GPU</text>
-<rect class="d-ext" x="20.0" y="466" width="156.0" height="46" fill="none" stroke="#363c4b" stroke-dasharray="4 3"/>
-<text class="d-name-ext" x="31.0" y="485" font-size="13" fill="#9aa2b0">WebGL2 / GLSL</text>
-<text class="d-sub" x="31.0" y="502" font-size="12" fill="#9aa2b0">浮動小数のテクスチャ</text>
-<rect class="d-ext" x="184.0" y="466" width="156.0" height="46" fill="none" stroke="#363c4b" stroke-dasharray="4 3"/>
-<text class="d-name-ext" x="195.0" y="485" font-size="13" fill="#9aa2b0">WebGL1</text>
-<text class="d-sub" x="195.0" y="502" font-size="12" fill="#9aa2b0">使えないときの予備</text>
+<defs><marker id="fluid-lab-arch-app-ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L7.5,4 L0,7.5 z" fill="#9aa2b0"/></marker></defs>
+<rect class="d-bg" width="360" height="622" fill="#0f1116"/>
+<rect x="6" y="6" width="348" height="606" rx="10" fill="#e9ecf1" fill-opacity="0.035" stroke="#363c4b"/>
+<path transform="translate(15 12) scale(0.625)" d="M3 4.5h18v14H3zM3 8.5h18M6 6.5h1M8.5 6.5h1" fill="none" stroke="#9aa2b0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="24" font-size="12" font-weight="600" fill="#9aa2b0">ブラウザの中</text>
+<rect x="14" y="34" width="332" height="92" rx="8" fill="#5b9cf5" fill-opacity="0.09" stroke="#5b9cf5" stroke-opacity="0.55"/>
+<text x="24" y="49" font-size="12" font-weight="600" fill="#5b9cf5">操作</text>
+<rect x="22" y="56" width="155" height="62" rx="6" fill="#0a0b0e" stroke="#363c4b"/>
+<rect x="30" y="65" width="26" height="26" rx="6" fill="#5b9cf5" fill-opacity="0.18"/>
+<path transform="translate(35 70) scale(0.667)" d="M3 4.5h18v14H3zM3 8.5h18M6 6.5h1M8.5 6.5h1" fill="none" stroke="#5b9cf5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="75" font-size="13" font-weight="500" fill="#e9ecf1">サイドバー</text>
+<text x="62" y="92" font-size="12" fill="#9aa2b0">モード切替・</text>
+<text x="62" y="106" font-size="12" fill="#9aa2b0">スライダー</text>
+<rect x="183" y="56" width="155" height="62" rx="6" fill="#0a0b0e" stroke="#363c4b"/>
+<rect x="191" y="65" width="26" height="26" rx="6" fill="#5b9cf5" fill-opacity="0.18"/>
+<path transform="translate(196 70) scale(0.667)" d="M2.5 6h19v12h-19zM6 10h.01M9.5 10h.01M13 10h.01M16.5 10h.01M7 14.5h10" fill="none" stroke="#5b9cf5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="223" y="75" font-size="13" font-weight="500" fill="#e9ecf1">キー・ポインタ</text>
+<text x="223" y="92" font-size="12" fill="#9aa2b0">1〜4・Space・</text>
+<text x="223" y="106" font-size="12" fill="#9aa2b0">ドラッグ</text>
+<line x1="180" y1="129" x2="180" y2="159" stroke="#9aa2b0" stroke-width="1.3" marker-end="url(#fluid-lab-arch-app-ah)"/>
+<rect x="124" y="134" width="112" height="20" rx="10" fill="#151820" stroke="#363c4b"/>
+<text x="180" y="148" text-anchor="middle" font-size="12" fill="#9aa2b0">操作・毎フレーム</text>
+<rect x="14" y="162" width="332" height="146" rx="8" fill="#a283f0" fill-opacity="0.09" stroke="#a283f0" stroke-opacity="0.55"/>
+<text x="24" y="177" font-size="12" font-weight="600" fill="#a283f0">ソルバ（4 モード）</text>
+<rect x="22" y="184" width="155" height="62" rx="6" fill="#0a0b0e" stroke="#363c4b"/>
+<rect x="30" y="193" width="26" height="26" rx="6" fill="#a283f0" fill-opacity="0.18"/>
+<path transform="translate(35 198) scale(0.667)" d="M3 8.5c3-3 6-3 9 0s6 3 9 0M3 15.5c3-3 6-3 9 0s6 3 9 0" fill="none" stroke="#a283f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="203" font-size="13" font-weight="500" fill="#e9ecf1">Stable Fluids</text>
+<text x="62" y="220" font-size="12" fill="#9aa2b0">インク 2D・GPU</text>
+<text x="62" y="234" font-size="12" fill="#9aa2b0">で解く</text>
+<rect x="183" y="184" width="155" height="62" rx="6" fill="#0a0b0e" stroke="#363c4b"/>
+<rect x="191" y="193" width="26" height="26" rx="6" fill="#a283f0" fill-opacity="0.18"/>
+<path transform="translate(196 198) scale(0.667)" d="M3 8.5c3-3 6-3 9 0s6 3 9 0M3 15.5c3-3 6-3 9 0s6 3 9 0" fill="none" stroke="#a283f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="223" y="203" font-size="13" font-weight="500" fill="#e9ecf1">FLIP/PIC 2D</text>
+<text x="223" y="220" font-size="12" fill="#9aa2b0">水 2D・JS で解く</text>
+<rect x="22" y="252" width="155" height="48" rx="6" fill="#0a0b0e" stroke="#363c4b"/>
+<rect x="30" y="261" width="26" height="26" rx="6" fill="#a283f0" fill-opacity="0.18"/>
+<path transform="translate(35 266) scale(0.667)" d="M3 8.5c3-3 6-3 9 0s6 3 9 0M3 15.5c3-3 6-3 9 0s6 3 9 0" fill="none" stroke="#a283f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="271" font-size="13" font-weight="500" fill="#e9ecf1">FLIP/PIC 3D</text>
+<text x="62" y="288" font-size="12" fill="#9aa2b0">水 3D・JS で解く</text>
+<rect x="183" y="252" width="155" height="48" rx="6" fill="#0a0b0e" stroke="#50c7d8" stroke-width="1.6"/>
+<rect x="191" y="261" width="26" height="26" rx="6" fill="#a283f0" fill-opacity="0.18"/>
+<path transform="translate(196 266) scale(0.667)" d="M3 8.5c3-3 6-3 9 0s6 3 9 0M3 15.5c3-3 6-3 9 0s6 3 9 0" fill="none" stroke="#a283f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="223" y="271" font-size="13" font-weight="500" fill="#e9ecf1">球面浅水方程式</text>
+<text x="223" y="288" font-size="12" fill="#9aa2b0">地球・GPU で解く</text>
+<line x1="180" y1="311" x2="180" y2="341" stroke="#9aa2b0" stroke-width="1.3" marker-end="url(#fluid-lab-arch-app-ah)"/>
+<rect x="142" y="316" width="76" height="20" rx="10" fill="#151820" stroke="#363c4b"/>
+<text x="180" y="330" text-anchor="middle" font-size="12" fill="#9aa2b0">粒子・格子</text>
+<rect x="14" y="344" width="332" height="132" rx="8" fill="#a283f0" fill-opacity="0.09" stroke="#a283f0" stroke-opacity="0.55"/>
+<text x="24" y="359" font-size="12" font-weight="600" fill="#a283f0">描画パス</text>
+<rect x="22" y="366" width="155" height="48" rx="6" fill="#0a0b0e" stroke="#363c4b"/>
+<rect x="30" y="375" width="26" height="26" rx="6" fill="#a283f0" fill-opacity="0.18"/>
+<path transform="translate(35 380) scale(0.667)" d="M12 3l9 4.5-9 4.5-9-4.5zM3 12l9 4.5 9-4.5M3 16.5 12 21l9-4.5" fill="none" stroke="#a283f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="385" font-size="13" font-weight="500" fill="#e9ecf1">メタボール</text>
+<text x="62" y="402" font-size="12" fill="#9aa2b0">水 2D の水面</text>
+<rect x="183" y="366" width="155" height="48" rx="6" fill="#0a0b0e" stroke="#363c4b"/>
+<rect x="191" y="375" width="26" height="26" rx="6" fill="#a283f0" fill-opacity="0.18"/>
+<path transform="translate(196 380) scale(0.667)" d="M12 3l9 4.5-9 4.5-9-4.5zM3 12l9 4.5 9-4.5M3 16.5 12 21l9-4.5" fill="none" stroke="#a283f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="223" y="385" font-size="13" font-weight="500" fill="#e9ecf1">SSFR</text>
+<text x="223" y="402" font-size="12" fill="#9aa2b0">深度・ぼかし・厚み</text>
+<rect x="22" y="420" width="316" height="48" rx="6" fill="#0a0b0e" stroke="#363c4b"/>
+<rect x="30" y="429" width="26" height="26" rx="6" fill="#a283f0" fill-opacity="0.18"/>
+<path transform="translate(35 434) scale(0.667)" d="M12 3l9 4.5-9 4.5-9-4.5zM3 12l9 4.5 9-4.5M3 16.5 12 21l9-4.5" fill="none" stroke="#a283f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="439" font-size="13" font-weight="500" fill="#e9ecf1">レイマーチ</text>
+<text x="62" y="456" font-size="12" fill="#9aa2b0">地形と海面を球で描く</text>
+<line x1="180" y1="479" x2="180" y2="509" stroke="#9aa2b0" stroke-width="1.3" marker-end="url(#fluid-lab-arch-app-ah)"/>
+<rect x="128.1" y="484" width="103.8" height="20" rx="10" fill="#151820" stroke="#363c4b"/>
+<text x="180" y="498" text-anchor="middle" font-size="12" fill="#9aa2b0">GLSL（文字列）</text>
+<rect x="14" y="512" width="332" height="92" rx="8" fill="#8b93a3" fill-opacity="0.09" stroke="#8b93a3" stroke-opacity="0.55"/>
+<text x="24" y="527" font-size="12" font-weight="600" fill="#8b93a3">GPU</text>
+<rect x="22" y="534" width="155" height="62" rx="6" fill="none" stroke="#363c4b" stroke-dasharray="4 3"/>
+<rect x="30" y="543" width="26" height="26" rx="6" fill="#9aa2b0" fill-opacity="0.12"/>
+<path transform="translate(35 548) scale(0.667)" d="M3.489 10.164c-.565.548-.885 1.172-.885 1.835 0 2.167 3.415 3.921 7.631 3.921 2.339 0 4.437-.484 5.837-1.335-1.533 1.426-4.265 2.43-7.385 2.43C3.89 17.015 0 14.769 0 11.999s3.89-5.014 8.689-5.014c3.131.002 5.872 1.009 7.398 2.444-1.399-.856-3.504-1.351-5.852-1.351-2.506 0-4.73.621-6.121 1.579l.785 3.395.971-3.481h.737l.971 3.481.805-3.481h.805L7.953 14.11h-.717l-.991-3.566L5.24 14.11h-.714zm19.839 3.48h-.162v.424h-.142v-.424h-.164v-.122h.468zm.064-.122h.209l.095.364.096-.364H24v.546h-.133v-.415h-.002l-.113.415h-.109l-.115-.415h-.003v.415h-.133zm-5.699.515c-.2.084-.399.126-.601.126-.319 0-.608-.055-.863-.166q-.3825-.1665-.645-.459c-.175-.195-.311-.424-.404-.688-.093-.263-.14-.547-.14-.851 0-.313.047-.601.14-.869.093-.269.226-.502.402-.699.175-.2.39-.355.645-.468s.541-.171.863-.171c.215 0 .421.034.621.098.199.064.381.16.543.284s.295.279.399.463.169.395.193.632h-.874c-.055-.233-.159-.408-.315-.525-.155-.118-.343-.176-.567-.176-.207 0-.382.04-.526.12s-.262.187-.35.322a1.41 1.41 0 0 0-.196.459c-.039.171-.062.348-.062.532 0 .175.02.346.062.512.04.167.107.315.196.448.088.133.206.24.35.32s.319.119.526.119c.303 0 .539-.077.705-.23s.262-.375.29-.668h-.922v-.689h1.75v2.255h-.584l-.093-.472c-.162.21-.344.357-.543.441m2.708-4.14v3.395h2.033v.774h-2.949V9.897zm-9.204 1.585c.109.151.191.337.251.557.053.21.08.452.08.716v.047H9.372c.011.41.164.876.807.876.45 0 .703-.344.719-.537l.002-.042h.592l-.007.051c-.008.075-.051.222-.135.377-.049.086-.104.166-.166.239a1.3 1.3 0 0 1-.248.218c-.071.046-.158.1-.287.139-.148.047-.326.069-.543.069-.415 0-.763-.151-1.007-.434a1.43 1.43 0 0 1-.266-.482c-.06-.182-.091-.386-.091-.601 0-.485.12-.896.348-1.186.125-.158.278-.28.457-.362.191-.086.41-.131.654-.131.218 0 .413.043.581.127.165.082.304.202.415.359m-1.064.047c-.402 0-.741.357-.765.785h1.543c-.046-.528-.302-.785-.778-.785m4.373.388c.058.182.086.381.084.588 0 .19-.022.385-.064.563-.049.206-.122.39-.22.545-.11.178-.252.318-.419.415-.186.109-.408.164-.654.164-.228 0-.426-.057-.585-.173a.89.89 0 0 1-.198-.193v.282h-.561V9.983h.59v1.393c.093-.111.202-.2.324-.262.146-.078.313-.118.497-.12.199 0 .383.04.547.118.158.075.295.184.408.324.109.135.193.297.251.481m-.53.67c0-.2-.013-.459-.111-.672-.12-.26-.335-.384-.654-.384-.3 0-.506.135-.628.417-.084.195-.126.452-.126.785 0 .696.412.942.765.942.244 0 .435-.102.565-.303.125-.191.189-.462.189-.785" fill="#e9ecf1"/>
+<text x="62" y="553" font-size="13" font-weight="500" fill="#9aa2b0">WebGL2 / GLSL</text>
+<text x="62" y="570" font-size="12" fill="#9aa2b0">浮動小数の</text>
+<text x="62" y="584" font-size="12" fill="#9aa2b0">テクスチャ</text>
+<rect x="183" y="534" width="155" height="62" rx="6" fill="none" stroke="#363c4b" stroke-dasharray="4 3"/>
+<rect x="191" y="543" width="26" height="26" rx="6" fill="#9aa2b0" fill-opacity="0.12"/>
+<path transform="translate(196 548) scale(0.667)" d="M3.489 10.164c-.565.548-.885 1.172-.885 1.835 0 2.167 3.415 3.921 7.631 3.921 2.339 0 4.437-.484 5.837-1.335-1.533 1.426-4.265 2.43-7.385 2.43C3.89 17.015 0 14.769 0 11.999s3.89-5.014 8.689-5.014c3.131.002 5.872 1.009 7.398 2.444-1.399-.856-3.504-1.351-5.852-1.351-2.506 0-4.73.621-6.121 1.579l.785 3.395.971-3.481h.737l.971 3.481.805-3.481h.805L7.953 14.11h-.717l-.991-3.566L5.24 14.11h-.714zm19.839 3.48h-.162v.424h-.142v-.424h-.164v-.122h.468zm.064-.122h.209l.095.364.096-.364H24v.546h-.133v-.415h-.002l-.113.415h-.109l-.115-.415h-.003v.415h-.133zm-5.699.515c-.2.084-.399.126-.601.126-.319 0-.608-.055-.863-.166q-.3825-.1665-.645-.459c-.175-.195-.311-.424-.404-.688-.093-.263-.14-.547-.14-.851 0-.313.047-.601.14-.869.093-.269.226-.502.402-.699.175-.2.39-.355.645-.468s.541-.171.863-.171c.215 0 .421.034.621.098.199.064.381.16.543.284s.295.279.399.463.169.395.193.632h-.874c-.055-.233-.159-.408-.315-.525-.155-.118-.343-.176-.567-.176-.207 0-.382.04-.526.12s-.262.187-.35.322a1.41 1.41 0 0 0-.196.459c-.039.171-.062.348-.062.532 0 .175.02.346.062.512.04.167.107.315.196.448.088.133.206.24.35.32s.319.119.526.119c.303 0 .539-.077.705-.23s.262-.375.29-.668h-.922v-.689h1.75v2.255h-.584l-.093-.472c-.162.21-.344.357-.543.441m2.708-4.14v3.395h2.033v.774h-2.949V9.897zm-9.204 1.585c.109.151.191.337.251.557.053.21.08.452.08.716v.047H9.372c.011.41.164.876.807.876.45 0 .703-.344.719-.537l.002-.042h.592l-.007.051c-.008.075-.051.222-.135.377-.049.086-.104.166-.166.239a1.3 1.3 0 0 1-.248.218c-.071.046-.158.1-.287.139-.148.047-.326.069-.543.069-.415 0-.763-.151-1.007-.434a1.43 1.43 0 0 1-.266-.482c-.06-.182-.091-.386-.091-.601 0-.485.12-.896.348-1.186.125-.158.278-.28.457-.362.191-.086.41-.131.654-.131.218 0 .413.043.581.127.165.082.304.202.415.359m-1.064.047c-.402 0-.741.357-.765.785h1.543c-.046-.528-.302-.785-.778-.785m4.373.388c.058.182.086.381.084.588 0 .19-.022.385-.064.563-.049.206-.122.39-.22.545-.11.178-.252.318-.419.415-.186.109-.408.164-.654.164-.228 0-.426-.057-.585-.173a.89.89 0 0 1-.198-.193v.282h-.561V9.983h.59v1.393c.093-.111.202-.2.324-.262.146-.078.313-.118.497-.12.199 0 .383.04.547.118.158.075.295.184.408.324.109.135.193.297.251.481m-.53.67c0-.2-.013-.459-.111-.672-.12-.26-.335-.384-.654-.384-.3 0-.506.135-.628.417-.084.195-.126.452-.126.785 0 .696.412.942.765.942.244 0 .435-.102.565-.303.125-.191.189-.462.189-.785" fill="#e9ecf1"/>
+<text x="223" y="553" font-size="13" font-weight="500" fill="#9aa2b0">WebGL1</text>
+<text x="223" y="570" font-size="12" fill="#9aa2b0">使えないときの予備</text>
 </svg>
