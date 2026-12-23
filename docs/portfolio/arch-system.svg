@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 392" width="360" height="392" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>Fluid Lab のシステム構成（ビルドと配信）</title>
+<defs><marker id="fluid-lab-arch-system-ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="d-head" d="M0,0.5 L7.5,4 L0,7.5 z" fill="#9aa2b0"/></marker></defs>
+<rect class="d-bg" width="360" height="392" fill="#0f1116"/>
+<text class="d-tier" x="10" y="22" font-size="12" fill="#6b7382">ソース</text>
+<rect class="d-box" x="10.0" y="30" width="166.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="21.0" y="49" font-size="13" fill="#e9ecf1">src/</text>
+<text class="d-sub" x="21.0" y="66" font-size="12" fill="#9aa2b0">JS 5・CSS・HTML の骨格</text>
+<rect class="d-ext" x="184.0" y="30" width="166.0" height="46" fill="none" stroke="#363c4b" stroke-dasharray="4 3"/>
+<text class="d-name-ext" x="195.0" y="49" font-size="13" fill="#9aa2b0">Chakra Petch</text>
+<text class="d-sub" x="195.0" y="66" font-size="12" fill="#9aa2b0">data URI で埋め込む</text>
+<line class="d-line" x1="60" y1="81" x2="60" y2="107" stroke="#9aa2b0" stroke-width="1.25" marker-end="url(#fluid-lab-arch-system-ah)"/>
+<text class="d-flow" x="72" y="98.0" font-size="12" fill="#9aa2b0">build.js で連結（依存 0）</text>
+<text class="d-tier" x="10" y="124" font-size="12" fill="#6b7382">成果物</text>
+<rect class="d-box" x="10.0" y="132" width="166.0" height="46" fill="#151820" stroke="#363c4b"/>
+<rect class="d-key" x="10.0" y="132" width="3" height="46" fill="#50c7d8"/>
+<text class="d-name" x="21.0" y="151" font-size="13" fill="#e9ecf1">fluid-lab.html</text>
+<text class="d-sub" x="21.0" y="168" font-size="12" fill="#9aa2b0">単一の HTML・219KB</text>
+<rect class="d-box" x="184.0" y="132" width="166.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="195.0" y="151" font-size="13" fill="#e9ecf1">index.html</text>
+<text class="d-sub" x="195.0" y="168" font-size="12" fill="#9aa2b0">紹介ページ・OGP</text>
+<line class="d-line" x1="60" y1="183" x2="60" y2="209" stroke="#9aa2b0" stroke-width="1.25" marker-end="url(#fluid-lab-arch-system-ah)"/>
+<text class="d-flow" x="72" y="200.0" font-size="12" fill="#9aa2b0">git push</text>
+<text class="d-tier" x="10" y="226" font-size="12" fill="#6b7382">配信</text>
+<rect class="d-ext" x="10.0" y="234" width="166.0" height="46" fill="none" stroke="#363c4b" stroke-dasharray="4 3"/>
+<text class="d-name-ext" x="21.0" y="253" font-size="13" fill="#9aa2b0">GitHub Pages</text>
+<text class="d-sub" x="21.0" y="270" font-size="12" fill="#9aa2b0">main をそのまま配信</text>
+<rect class="d-ext" x="184.0" y="234" width="166.0" height="46" fill="none" stroke="#363c4b" stroke-dasharray="4 3"/>
+<text class="d-name-ext" x="195.0" y="253" font-size="13" fill="#9aa2b0">Claude Artifact</text>
+<text class="d-sub" x="195.0" y="270" font-size="12" fill="#9aa2b0">外部の読み込みを禁止</text>
+<line class="d-line" x1="60" y1="285" x2="60" y2="311" stroke="#9aa2b0" stroke-width="1.25" marker-end="url(#fluid-lab-arch-system-ah)"/>
+<text class="d-flow" x="72" y="302.0" font-size="12" fill="#9aa2b0">HTML 1 枚</text>
+<text class="d-tier" x="10" y="328" font-size="12" fill="#6b7382">ブラウザ</text>
+<rect class="d-ext" x="10.0" y="336" width="340" height="46" fill="none" stroke="#363c4b" stroke-dasharray="4 3"/>
+<text class="d-name-ext" x="21.0" y="355" font-size="13" fill="#9aa2b0">WebGL2</text>
+<text class="d-sub" x="21.0" y="372" font-size="12" fill="#9aa2b0">計算と描画のすべて。保存も通信もしない</text>
+</svg>

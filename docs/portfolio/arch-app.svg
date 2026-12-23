@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 538" width="360" height="538" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>Fluid Lab のアプリケーション構成</title>
+<defs><marker id="fluid-lab-arch-app-ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="d-head" d="M0,0.5 L7.5,4 L0,7.5 z" fill="#9aa2b0"/></marker></defs>
+<rect class="d-bg" width="360" height="538" fill="#0f1116"/>
+<rect class="d-frame" x="8" y="10" width="344" height="512" fill="#0a0b0e" stroke="#232733"/>
+<text class="d-frame-label" x="342" y="25" text-anchor="end" font-size="12" fill="#6b7382">ブラウザの中</text>
+<text class="d-tier" x="20" y="44" font-size="12" fill="#6b7382">操作</text>
+<rect class="d-box" x="20.0" y="52" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="31.0" y="71" font-size="13" fill="#e9ecf1">サイドバー</text>
+<text class="d-sub" x="31.0" y="88" font-size="12" fill="#9aa2b0">モード切替・スライダー</text>
+<rect class="d-box" x="184.0" y="52" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="195.0" y="71" font-size="13" fill="#e9ecf1">キー・ポインタ</text>
+<text class="d-sub" x="195.0" y="88" font-size="12" fill="#9aa2b0">1〜4・Space・ドラッグ</text>
+<line class="d-line" x1="60" y1="103" x2="60" y2="129" stroke="#9aa2b0" stroke-width="1.25" marker-end="url(#fluid-lab-arch-app-ah)"/>
+<text class="d-flow" x="72" y="120.0" font-size="12" fill="#9aa2b0">操作・毎フレーム</text>
+<text class="d-tier" x="20" y="146" font-size="12" fill="#6b7382">ソルバ（4 モード）</text>
+<rect class="d-box" x="20.0" y="154" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="31.0" y="173" font-size="13" fill="#e9ecf1">Stable Fluids</text>
+<text class="d-sub" x="31.0" y="190" font-size="12" fill="#9aa2b0">インク 2D・GPU で解く</text>
+<rect class="d-box" x="184.0" y="154" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="195.0" y="173" font-size="13" fill="#e9ecf1">FLIP/PIC 2D</text>
+<text class="d-sub" x="195.0" y="190" font-size="12" fill="#9aa2b0">水 2D・JS で解く</text>
+<rect class="d-box" x="20.0" y="208" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="31.0" y="227" font-size="13" fill="#e9ecf1">FLIP/PIC 3D</text>
+<text class="d-sub" x="31.0" y="244" font-size="12" fill="#9aa2b0">水 3D・JS で解く</text>
+<rect class="d-box" x="184.0" y="208" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<rect class="d-key" x="184.0" y="208" width="3" height="46" fill="#50c7d8"/>
+<text class="d-name" x="195.0" y="227" font-size="13" fill="#e9ecf1">球面浅水方程式</text>
+<text class="d-sub" x="195.0" y="244" font-size="12" fill="#9aa2b0">地球・GPU で解く</text>
+<line class="d-line" x1="60" y1="259" x2="60" y2="285" stroke="#9aa2b0" stroke-width="1.25" marker-end="url(#fluid-lab-arch-app-ah)"/>
+<text class="d-flow" x="72" y="276.0" font-size="12" fill="#9aa2b0">粒子・格子</text>
+<text class="d-tier" x="20" y="302" font-size="12" fill="#6b7382">描画パス</text>
+<rect class="d-box" x="20.0" y="310" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="31.0" y="329" font-size="13" fill="#e9ecf1">メタボール</text>
+<text class="d-sub" x="31.0" y="346" font-size="12" fill="#9aa2b0">水 2D の水面</text>
+<rect class="d-box" x="184.0" y="310" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="195.0" y="329" font-size="13" fill="#e9ecf1">SSFR</text>
+<text class="d-sub" x="195.0" y="346" font-size="12" fill="#9aa2b0">深度・ぼかし・厚み</text>
+<rect class="d-box" x="20.0" y="364" width="320" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="31.0" y="383" font-size="13" fill="#e9ecf1">レイマーチ</text>
+<text class="d-sub" x="31.0" y="400" font-size="12" fill="#9aa2b0">地形と海面を球で描く</text>
+<line class="d-line" x1="60" y1="415" x2="60" y2="441" stroke="#9aa2b0" stroke-width="1.25" marker-end="url(#fluid-lab-arch-app-ah)"/>
+<text class="d-flow" x="72" y="432.0" font-size="12" fill="#9aa2b0">GLSL（文字列）</text>
+<text class="d-tier" x="20" y="458" font-size="12" fill="#6b7382">GPU</text>
+<rect class="d-ext" x="20.0" y="466" width="156.0" height="46" fill="none" stroke="#363c4b" stroke-dasharray="4 3"/>
+<text class="d-name-ext" x="31.0" y="485" font-size="13" fill="#9aa2b0">WebGL2 / GLSL</text>
+<text class="d-sub" x="31.0" y="502" font-size="12" fill="#9aa2b0">浮動小数のテクスチャ</text>
+<rect class="d-ext" x="184.0" y="466" width="156.0" height="46" fill="none" stroke="#363c4b" stroke-dasharray="4 3"/>
+<text class="d-name-ext" x="195.0" y="485" font-size="13" fill="#9aa2b0">WebGL1</text>
+<text class="d-sub" x="195.0" y="502" font-size="12" fill="#9aa2b0">使えないときの予備</text>
+</svg>
